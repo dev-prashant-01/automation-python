@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Login Page</title>
+  </head>
+  <body>
+    <h2>Login</h2>
+
+    <input type="text" id="username" placeholder="Username" /><br /><br />
+    <input type="password" id="password" placeholder="Password" /><br /><br />
+
+    <button id="loginBtn" onclick="login()">Login</button>
+
+    <p id="success" style="color: green; display: none">Login Successful</p>
+    <p id="error" style="color: red; display: none">Invalid Credentials</p>
+
+    <script>
+      function login() {
+        let user = document.getElementById("username").value;
+        let pass = document.getElementById("password").value;
+
+        if (user === "admin" && pass === "admin123") {
+          document.getElementById("success").style.display = "block";
+          document.getElementById("error").style.display = "none";
+        } else {
+          document.getElementById("error").style.display = "block";
+          document.getElementById("success").style.display = "none";
+        }
+      }
+    </script>
+  </body>
+</html>
